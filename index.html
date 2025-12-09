@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en" data-theme>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Name — Portfolio</title>
+  <meta name="description" content="Portfolio of Your Name — projects, about, contact." />
+
+  <!-- Link the CSS file -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#hero">Your Name</a>
+
+      <nav class="nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#resume">Resume</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-controls">
+        <button id="theme-toggle" class="btn icon-btn" aria-label="Toggle theme" title="Toggle theme">
+          <span id="theme-icon" aria-hidden="true">🌙</span>
+        </button>
+
+        <button id="menu-toggle" class="btn icon-btn mobile-only" aria-label="Open menu" aria-expanded="false">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO / LANDING -->
+    <section id="hero" class="hero container animate-on-scroll">
+      <div class="hero-content">
+        <h1>Hi, I'm <span class="accent">Your Name</span></h1>
+        <p class="lead">A concise tagline: software engineer, designer, problem solver. Replace this with your short intro.</p>
+        <p>
+          <a class="btn" href="#projects">See my work</a>
+          <a class="btn ghost" href="#contact">Contact me</a>
+        </p>
+      </div>
+
+      <div class="hero-image" aria-hidden="true">
+        <div class="placeholder-illustration">[Your image]</div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section container animate-on-scroll">
+      <h2 class="section-title">About</h2>
+      <div class="grid">
+        <div>
+          <p>Short bio — who you are, technologies you like, what you’re looking for. Keep it 3–5 sentences.</p>
+          <ul class="meta-list">
+            <li><strong>Location:</strong> City, Country</li>
+            <li><strong>Available for:</strong> Freelance / Full-time / Contract</li>
+            <li><strong>Contact:</strong> <a href="mailto:you@example.com">you@example.com</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Skills</h3>
+          <ul class="skill-list">
+            <li>JavaScript / TypeScript</li>
+            <li>React / Vue / Svelte</li>
+            <li>Python / Flask / FastAPI</li>
+            <li>Docker / Kubernetes</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section container animate-on-scroll">
+      <h2 class="section-title">Projects</h2>
+      <div class="projects-grid">
+        <!-- Project card -->
+        <article class="card project animate-on-scroll">
+          <div class="card-body">
+            <h3>Project Title</h3>
+            <p>Short description of the project. What it does and why it’s interesting.</p>
+            <p class="card-actions">
+              <a class="btn small" href="#" target="_blank" rel="noopener">Live</a>
+              <a class="btn small ghost" href="#" target="_blank" rel="noopener">Code</a>
+            </p>
+          </div>
+        </article>
+
+        <!-- Duplicate this card for more projects -->
+        <article class="card project animate-on-scroll">
+          <div class="card-body">
+            <h3>Another Project</h3>
+            <p>Short description; add tags or tech stack here.</p>
+            <p class="card-actions">
+              <a class="btn small" href="#" target="_blank" rel="noopener">Live</a>
+              <a class="btn small ghost" href="#" target="_blank" rel="noopener">Code</a>
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- RESUME / EXPERIENCE -->
+    <section id="resume" class="section container animate-on-scroll">
+      <h2 class="section-title">Resume</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <h4>Role — Company</h4>
+          <p class="muted">Jan 2024 — Present</p>
+          <p>Short list of responsibilities or achievements.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section container animate-on-scroll">
+      <h2 class="section-title">Contact</h2>
+      <p>If you'd like to work together or just say hi, drop a message below.</p>
+
+      <form id="contact-form" class="contact-form" action="#" method="POST" onsubmit="return false;">
+        <label>
+          <span class="label-text">Name</span>
+          <input type="text" name="name" required placeholder="Your name">
+        </label>
+
+        <label>
+          <span class="label-text">Email</span>
+          <input type="email" name="email" required placeholder="you@example.com">
+        </label>
+
+        <label>
+          <span class="label-text">Message</span>
+          <textarea name="message" required placeholder="A short message" rows="5"></textarea>
+        </label>
+
+        <p><button class="btn" type="submit">Send message</button></p>
+      </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container">
+        <p>© <span id="year"></span> Your Name. Built with care.</p>
+        <p class="muted">Find me on <a href="#" target="_blank" rel="noopener">GitHub</a> · <a href="#" target="_blank" rel="noopener">LinkedIn</a></p>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Mobile menu -->
+  <div id="mobile-menu" class="mobile-menu" aria-hidden="true">
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- Link the JS file -->
+  <script src="script.js" defer></script>
+</body>
+</html>
